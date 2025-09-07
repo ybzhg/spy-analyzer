@@ -5,3 +5,7 @@ config.py
 # Python cache
 __pycache__/
 *.pyc
+
+# Data and editor swap files
+*.csv
+*.swp
