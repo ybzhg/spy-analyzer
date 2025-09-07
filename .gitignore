@@ -1,0 +1,7 @@
+# Keep secrets and local config out of git
+config.py
+.env
+
+# Python cache
+__pycache__/
+*.pyc
